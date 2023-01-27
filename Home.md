@@ -4,5 +4,7 @@
 
 *[[1-1 Network Connectivity testing]]
 
+
 *[[2-1 Intro to Packet Tracer and Deploying/Pinging Devices]]
+
 *[[2-2 Observing LAN Activity]]
