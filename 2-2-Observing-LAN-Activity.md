@@ -1,0 +1,1 @@
+ip route show (linux) and ip config /all (windows)
