@@ -1,6 +1,9 @@
 ## Configuration
 I used my Windows 10 VM in its standard configuration
 
+## Summary
+In this lab, I 
+
 ## Commands
 -Command ipconfig on Windows is a tool to find your computer's IP address, among other bits of data. Under Linux systems it is ifconfig
 -Append /all for more information
