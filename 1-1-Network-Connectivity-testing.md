@@ -15,5 +15,5 @@ In this lab, I
 -nslookup allows me to query the Domain Name System (DNS) to obtain domain name or IP address mapping or for any other specific DNS record.
 -leaves me with a > prompt; exit out with CTRL+C
 
-## Problems
+## Problems and Troubleshooting
 When pinging a fellow classmate with "ping (IPv4 Address)", half the packets were lost and timed out, while the other half failed. However, when I tried again on a different day, the ping was successful.
