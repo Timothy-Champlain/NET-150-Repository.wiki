@@ -8,3 +8,14 @@ them.
 
 Individual labs will also contain specific items to include or questions to answer within 
 your tech journal.
+
+## Configuration
+
+
+## Summary
+
+
+## Commands
+
+
+## Problems and Troubleshooting
