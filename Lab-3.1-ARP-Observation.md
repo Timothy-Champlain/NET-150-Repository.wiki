@@ -2,7 +2,7 @@
 I used my Linux VM in standard configuration
 
 ## Summary
-
+In this lab, I learned to clear my ARP cache, find the ARP broadcast used to find the target's MAC address within the foster network, and that for a target outside the foster network, the default gateway will be pinged instead
 
 ## Commands
 -sudo arp -d [hostname] to clear arp cache
