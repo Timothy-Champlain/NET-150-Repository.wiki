@@ -17,3 +17,5 @@
 *[[4-2 Simple Routing Lab]]
 
 *[[4-3 Simple 2-Network Packet Tracer Lab]]
+
+*[[5-1 Routing Lab]]
