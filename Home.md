@@ -21,3 +21,5 @@
 *[[5-1 Routing Lab]]
 
 *[[6-2 Classful Subnetting]]
+
+*[[7-1 VLSM]]
