@@ -23,3 +23,5 @@
 *[[6-2 Classful Subnetting]]
 
 *[[7-1 VLSM]]
+
+*[[midsemester notes]]
