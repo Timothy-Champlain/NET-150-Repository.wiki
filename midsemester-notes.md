@@ -19,9 +19,20 @@ OSI (7-1):
 -Data link = establishes and terminates a connection between two physically-connected nodes on a network, breaks up packets into frames and sends them from source to destination. Composed of Logical Link Control (identifies network protocols, performs error checking and synchronizes frames) and Media Access Control (uses MAC addresses to connect devices and define permissions to transmit and receive data).
 -Physical = responsible for the physical cable or wireless connection between network nodes, defines the connector, the electrical cable or wireless technology connecting the devices, and is responsible for transmission of the raw data
 
-A router 
+A router connects 2 or more networks or subnets 
 
+A network hub is a node which broadcasts to all devices connected to it
+A network switch send packets directly to devices
+
+A broadcast domain is a collection of network devices that receive broadcast traffic from each other
+The broadcast address is a multipoint connection in IP networks that automatically reaches all nodes in the network without knowing the recipient addresses
+A default gateway is the IP address which sends traffic to other networks or subnets
+
+IPv4 is a 32 bit number which identifies a network interface on a machine. Think of it like a license plate, while the MAC Address is the Vehicle Registration Information. 
 Private IP addresses, can’t route to these on the internet:
 192.168
 172.16 up to 31
 Starts with 10
+
+A subnet mask divides the IP address into 2 parts: the host and the network. Allows them to be many more IP addresses.
+![image](https://user-images.githubusercontent.com/115021814/224192098-b575e836-091c-48ee-a616-ecf253c8423b.png)
