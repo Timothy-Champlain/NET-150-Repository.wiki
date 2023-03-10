@@ -36,3 +36,5 @@ Starts with 10
 
 A subnet mask divides the IP address into 2 parts: the host and the network. Allows them to be many more IP addresses.
 ![image](https://user-images.githubusercontent.com/115021814/224192098-b575e836-091c-48ee-a616-ecf253c8423b.png)
+
+ICMP and 
