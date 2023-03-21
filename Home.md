@@ -25,3 +25,5 @@
 *[[7-1 VLSM]]
 
 *[[midsemester notes]]
+
+*[[9-1 More Static Routes]]
