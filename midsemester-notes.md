@@ -40,3 +40,6 @@ A subnet mask divides the IP address into 2 parts: the host and the network. All
 ICMP and ARP in wireshark
 
 You can do this
+
+Switch is point to point
+Hub is broadcasts to all nodes
