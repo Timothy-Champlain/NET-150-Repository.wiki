@@ -2,7 +2,7 @@
 Cisco Packet Tracer
 
 ## Summary
-
+Static routing is less fun than dynamic routing, it makes Professor Ginter sad :(
 
 ## Commands
 
