@@ -27,3 +27,5 @@
 *[[midsemester notes]]
 
 *[[9-1 More Static Routes]]
+
+*[[10-1 Packet Tracer RIP Lab]]
