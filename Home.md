@@ -31,3 +31,7 @@
 *[[10-1 Packet Tracer RIP Lab]]
 
 *[[10-2]]
+
+*[[11-1 Packet Tracer VLANs 1]]
+
+*[[11-2 Packet Tracer VLANs 2]]
