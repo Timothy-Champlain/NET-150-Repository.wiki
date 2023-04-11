@@ -14,4 +14,4 @@ Even after following lab instructions, I wasn't able to ping between networks, o
 
 There was a native at the end of encapsulation dot1Q native, fix is as follows: 
 
-config t [enter] interface FastEthernet0/0.10 [enter] no encapsulation dot1Q 10 native [enter] encapsulation dot1Q 10 [enter] ip address 192.168.10.1 255.255.255.0
+config t [enter] interface FastEthernet0/0.10 [enter] no encapsulation dot1Q 10 native [enter] encapsulation dot1Q 10 [enter] ip address 192.168.10.1 255.255.255.0 [enter] ctl+z
