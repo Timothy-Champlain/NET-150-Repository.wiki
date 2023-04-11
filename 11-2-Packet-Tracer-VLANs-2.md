@@ -2,7 +2,7 @@
 Cisco packet tracer
 
 ## Summary
-
+Using the preexisting lab 11.1, I added a router on a stick, configured the VLAN database, RIP v2, and pinged between VLANs
 
 ## Commands
 
