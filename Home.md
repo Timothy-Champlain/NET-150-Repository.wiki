@@ -35,3 +35,5 @@
 *[[11-1 Packet Tracer VLANs 1]]
 
 *[[11-2 Packet Tracer VLANs 2]]
+
+*[[12-2 WLAN]]
